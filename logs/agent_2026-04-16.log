@@ -1,0 +1,532 @@
+2026-04-16 14:07:16,518 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 14:08:55,528 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 14:08:55,534 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：扫地机器人在我所在的地区的气温下如何保养
+2026-04-16 14:09:00,332 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 14:09:00,334 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 14:09:00,336 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 14:09:00,339 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 14:09:00,339 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：上海
+2026-04-16 14:09:04,567 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-16 14:09:04,567 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '上海'}
+2026-04-16 14:09:04,568 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-16 14:09:04,569 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-16 14:09:04,570 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：天气好
+2026-04-16 14:09:09,797 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: reg_summarize
+2026-04-16 14:09:09,798 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '扫地机器人在不同气温下的保养方法'}
+2026-04-16 14:09:16,010 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： reg_summarize调用成功
+2026-04-16 14:09:16,012 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 7条消息。
+2026-04-16 14:09:16,012 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：参考资料中未提及扫地机器人在不同气温下的保养方法。
+2026-04-16 14:09:20,704 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: reg_summarize
+2026-04-16 14:09:20,705 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '扫地机器人高温或低温环境使用和保养注意事项'}
+2026-04-16 14:09:27,770 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： reg_summarize调用成功
+2026-04-16 14:09:27,772 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 9条消息。
+2026-04-16 14:09:27,772 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：扫地机器人应在0℃~40℃环境中使用，避免高温或低温环境。高温可能导致电池过热、缩短寿命甚至起火；低温会降低电池活性，影响续航和吸力。长期不用时应将电量保持在50%左右，存放在干燥阴凉处，并定期充电以保护电池。
+2026-04-16 14:14:43,556 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 14:14:43,564 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：扫地机器人在我所在的地区的气温下如何保养
+2026-04-16 14:14:48,476 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 14:14:48,476 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 14:14:48,477 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 14:14:48,478 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 14:14:48,479 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：上海
+2026-04-16 14:14:53,530 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-16 14:14:53,531 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '上海'}
+2026-04-16 14:14:53,532 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-16 14:14:53,533 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-16 14:14:53,533 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：天气好
+2026-04-16 14:14:58,055 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: reg_summarize
+2026-04-16 14:14:58,056 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '扫地机器人在不同气温和湿度条件下的保养方法'}
+2026-04-16 14:15:04,343 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： reg_summarize调用成功
+2026-04-16 14:15:04,344 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 7条消息。
+2026-04-16 14:15:04,345 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：参考资料中未提及扫地机器人在不同气温和湿度条件下的保养方法。
+2026-04-16 14:16:29,813 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 14:16:29,819 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：扫地机器人在我所在的地区的气温下如何保养
+2026-04-16 14:16:35,355 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 14:16:35,356 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 14:16:35,357 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 14:16:35,358 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 14:16:35,358 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：上海
+2026-04-16 14:16:39,709 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-16 14:16:39,709 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '上海'}
+2026-04-16 14:16:39,711 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-16 14:16:39,712 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-16 14:16:39,712 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：全国天气好
+2026-04-16 14:16:46,146 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: reg_summarize
+2026-04-16 14:16:46,146 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '扫地机器人在不同气温和湿度环境下的保养方法'}
+2026-04-16 14:16:52,435 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： reg_summarize调用成功
+2026-04-16 14:16:52,436 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 7条消息。
+2026-04-16 14:16:52,436 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：参考资料中未提及扫地机器人在不同气温和湿度环境下的具体保养方法。
+2026-04-16 14:16:57,773 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: reg_summarize
+2026-04-16 14:16:57,774 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '扫地机器人的日常保养和维护方法'}
+2026-04-16 14:17:05,934 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： reg_summarize调用成功
+2026-04-16 14:17:05,935 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 9条消息。
+2026-04-16 14:17:05,935 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：扫地机器人的日常保养和维护方法包括：定期清理尘盒，避免积尘影响吸力；清洁主刷和边刷，防止毛发缠绕；擦拭传感器和充电触点，确保正常工作与充电；检查并清理滚刷和滤网，必要时更换滤网；保持机器人底部清洁，避免异物卡住轮子或传感器。
+2026-04-16 14:19:53,470 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 14:19:53,477 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：扫地机器人在我所在的地区的气温下如何保养
+2026-04-16 14:19:58,426 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 14:19:58,427 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 14:19:58,428 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 14:19:58,429 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 14:19:58,430 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：上海
+2026-04-16 14:20:02,765 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-16 14:20:02,765 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '上海'}
+2026-04-16 14:20:02,767 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-16 14:20:02,768 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-16 14:20:02,768 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：全国天气好
+2026-04-16 14:20:08,586 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: reg_summarize
+2026-04-16 14:20:08,586 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '扫地机器人在不同气温和湿度环境下的保养方法'}
+2026-04-16 14:20:14,645 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： reg_summarize调用成功
+2026-04-16 14:20:14,646 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 7条消息。
+2026-04-16 14:20:14,646 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：参考资料中未提及扫地机器人在不同气温和湿度环境下的具体保养方法。
+2026-04-16 14:31:15,602 - agent - INFO -vector_store.py:66 - 文件D:\PycharmProject\AgentProject\data\扫地机器人100问.pdf已经存在
+2026-04-16 14:31:15,606 - agent - INFO -vector_store.py:66 - 文件D:\PycharmProject\AgentProject\data\扫地机器人100问2.txt已经存在
+2026-04-16 14:31:15,609 - agent - INFO -vector_store.py:66 - 文件D:\PycharmProject\AgentProject\data\扫拖一体机器人100问.txt已经存在
+2026-04-16 14:31:15,613 - agent - INFO -vector_store.py:66 - 文件D:\PycharmProject\AgentProject\data\维护保养.txt已经存在
+2026-04-16 14:31:15,616 - agent - INFO -vector_store.py:66 - 文件D:\PycharmProject\AgentProject\data\选购指南.txt已经存在
+2026-04-16 14:31:15,620 - agent - INFO -vector_store.py:66 - 文件D:\PycharmProject\AgentProject\data\鞋码推荐.txt已经存在
+2026-04-16 14:33:02,625 - agent - INFO -vector_store.py:66 - 文件D:\PycharmProject\AgentProject\data\扫地机器人100问.pdf已经存在
+2026-04-16 14:33:02,627 - agent - INFO -vector_store.py:66 - 文件D:\PycharmProject\AgentProject\data\扫地机器人100问2.txt已经存在
+2026-04-16 14:33:02,629 - agent - INFO -vector_store.py:66 - 文件D:\PycharmProject\AgentProject\data\扫拖一体机器人100问.txt已经存在
+2026-04-16 14:33:02,630 - agent - INFO -vector_store.py:66 - 文件D:\PycharmProject\AgentProject\data\维护保养.txt已经存在
+2026-04-16 14:33:02,632 - agent - INFO -vector_store.py:66 - 文件D:\PycharmProject\AgentProject\data\选购指南.txt已经存在
+2026-04-16 14:33:02,634 - agent - INFO -vector_store.py:66 - 文件D:\PycharmProject\AgentProject\data\鞋码推荐.txt已经存在
+2026-04-16 14:33:43,274 - agent - INFO -vector_store.py:80 - [加载知识库]D:\PycharmProject\AgentProject\data\扫地机器人100问.pdf成功
+2026-04-16 14:33:54,824 - agent - INFO -vector_store.py:80 - [加载知识库]D:\PycharmProject\AgentProject\data\扫地机器人100问2.txt成功
+2026-04-16 14:34:10,016 - agent - INFO -vector_store.py:80 - [加载知识库]D:\PycharmProject\AgentProject\data\扫拖一体机器人100问.txt成功
+2026-04-16 14:34:28,795 - agent - INFO -vector_store.py:80 - [加载知识库]D:\PycharmProject\AgentProject\data\维护保养.txt成功
+2026-04-16 14:34:43,212 - agent - INFO -vector_store.py:80 - [加载知识库]D:\PycharmProject\AgentProject\data\选购指南.txt成功
+2026-04-16 14:34:46,039 - agent - INFO -vector_store.py:80 - [加载知识库]D:\PycharmProject\AgentProject\data\鞋码推荐.txt成功
+2026-04-16 14:35:36,486 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 14:35:36,491 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：扫地机器人在我所在的地区的气温下如何保养
+2026-04-16 14:35:41,867 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 14:35:41,867 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 14:35:41,868 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 14:35:41,870 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 14:35:41,870 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：上海
+2026-04-16 14:35:46,105 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-16 14:35:46,105 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '上海'}
+2026-04-16 14:35:46,106 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-16 14:35:46,107 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-16 14:35:46,107 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：全国天气好
+2026-04-16 14:35:52,403 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: reg_summarize
+2026-04-16 14:35:52,404 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '扫地机器人在不同气温和湿度条件下的保养方法'}
+2026-04-16 14:35:59,877 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： reg_summarize调用成功
+2026-04-16 14:35:59,878 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 7条消息。
+2026-04-16 14:35:59,878 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：在南方回南天或潮湿环境中，应减少拖地频次，使用干拖模式，每日晾干机器人机身及耗材，并每周进行除湿处理；在北方干燥多灰环境中，需增大吸力档位，每日清理尘盒，每月深度清洁风道和滤网，拖地时调至中档出水量。
+2026-04-16 14:37:48,023 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 14:37:48,030 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：扫地机器人在我所在的地区的气温下如何保养
+2026-04-16 14:37:54,373 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 14:37:54,374 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 14:37:54,375 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 14:37:54,376 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 14:37:54,376 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：上海
+2026-04-16 14:37:58,770 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-16 14:37:58,770 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '上海'}
+2026-04-16 14:37:58,772 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-16 14:37:58,773 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-16 14:37:58,773 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：全国天气好
+2026-04-16 14:38:04,811 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: reg_summarize
+2026-04-16 14:38:04,811 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '扫地机器人在不同气温和湿度环境下的保养方法'}
+2026-04-16 14:38:12,119 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： reg_summarize调用成功
+2026-04-16 14:38:12,121 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 7条消息。
+2026-04-16 14:38:12,121 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：在南方回南天或潮湿环境中，应减少拖地频次，使用干拖模式，每日晾干机器人机身和耗材，并每周进行除湿处理；在北方干燥或多灰环境中，需增大吸力档位，每日清理尘盒，每月深度清洁风道和滤网，拖地时调至中档出水量。
+2026-04-16 14:39:47,987 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 14:39:47,992 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：扫地机器人在我所在的地区的气温下如何保养
+2026-04-16 14:39:52,691 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 14:39:52,691 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 14:39:52,692 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 14:39:52,694 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 14:39:52,694 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：上海
+2026-04-16 14:39:56,796 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-16 14:39:56,796 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '上海'}
+2026-04-16 14:39:56,797 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-16 14:39:56,799 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-16 14:39:56,799 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：全国天气好
+2026-04-16 14:40:02,709 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: reg_summarize
+2026-04-16 14:40:02,709 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '扫地机器人在不同气温和湿度环境下的保养方法'}
+2026-04-16 14:40:10,157 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： reg_summarize调用成功
+2026-04-16 14:40:10,158 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 7条消息。
+2026-04-16 14:40:10,159 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：在南方回南天或潮湿环境中，应减少拖地频次，使用干拖模式，每日晾干机身和耗材，并每周进行除湿处理；在北方干燥多灰环境中，需增大吸力档位，每日清理尘盒，每月深度清洁风道和滤网，拖地时调至中档出水量。
+2026-04-16 14:41:38,025 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 14:41:38,030 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：扫地机器人在我所在的地区的气温下如何保养
+2026-04-16 14:46:22,570 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 14:46:22,575 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：扫地机器人在我所在的地区的气温下如何保养
+2026-04-16 14:46:27,640 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 14:46:27,640 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 14:46:27,641 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 14:46:27,642 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 14:46:27,642 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：上海
+2026-04-16 14:46:32,078 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-16 14:46:32,078 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '上海'}
+2026-04-16 14:46:32,079 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-16 14:46:32,080 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-16 14:46:32,081 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：全国天气好
+2026-04-16 14:46:38,260 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: rag_summarize
+2026-04-16 14:46:38,260 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '扫地机器人在不同气温条件下的保养方法'}
+2026-04-16 14:46:44,542 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： rag_summarize调用成功
+2026-04-16 14:46:44,543 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 7条消息。
+2026-04-16 14:46:44,543 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：在夏季高温环境下，应避免扫地机器人在阳光直射处工作，确保充电环境通风良好，并每周检查电池温度以防过热。
+2026-04-16 14:48:39,747 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 14:48:39,753 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：扫地机器人在我所在的地区的气温下如何保养
+2026-04-16 14:48:45,074 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 14:48:45,075 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 14:48:45,076 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 14:48:45,077 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 14:48:45,077 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：上海
+2026-04-16 14:48:49,139 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-16 14:48:49,139 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '上海'}
+2026-04-16 14:48:49,140 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-16 14:48:49,141 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-16 14:48:49,141 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：全国天气好
+2026-04-16 14:48:56,826 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: rag_summarize
+2026-04-16 14:48:56,827 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '扫地机器人在不同气温和湿度环境下的保养方法'}
+2026-04-16 14:49:04,982 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： rag_summarize调用成功
+2026-04-16 14:49:04,984 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 7条消息。
+2026-04-16 14:49:04,984 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：在南方回南天或潮湿环境中，应减少拖地频次，使用干拖模式，每日晾干机器人机身和耗材，并每周进行除湿处理；在北方干燥多灰环境中，需增大吸力档位，每日清理尘盒，每月深度清洁风道和滤网，拖地时调至中档出水量。
+2026-04-16 14:52:17,212 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 14:52:17,217 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：扫地机器人在我所在的地区的气温下如何保养
+2026-04-16 14:52:23,376 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 14:52:23,377 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 14:52:23,378 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 14:52:23,381 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 14:52:23,381 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：上海
+2026-04-16 14:52:34,273 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-16 14:52:34,273 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '上海'}
+2026-04-16 14:52:34,274 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-16 14:52:34,276 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-16 14:52:34,276 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：全国天气好
+2026-04-16 14:52:42,716 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: rag_summarize
+2026-04-16 14:52:42,716 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '不同气温和湿度环境下扫地机器人的保养方法'}
+2026-04-16 14:52:53,277 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： rag_summarize调用成功
+2026-04-16 14:52:53,956 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 7条消息。
+2026-04-16 14:52:53,962 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：在不同气温和湿度环境下，扫地机器人的保养方法如下：南方回南天或潮湿环境中，应减少拖地频次，使用干拖模式，每日晾干机身和耗材，并每周进行除湿处理；北方干燥或多灰环境中，需增大吸力档位，每日清理尘盒，每月深度清洁风道和滤网，拖地时调至中档出水量；多尘或风沙大的环境，应每日清理尘盒和滤网，每周更换边刷，并关闭拖地功能以防灰尘与水渍结块。
+2026-04-16 14:56:50,276 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 14:56:50,282 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：扫地机器人在我所在的地区的气温下如何保养
+2026-04-16 14:57:06,856 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 14:57:06,857 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 14:57:06,858 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 14:57:06,861 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 14:57:06,861 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：上海
+2026-04-16 14:57:19,151 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-16 14:57:19,151 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '上海'}
+2026-04-16 14:57:19,152 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-16 14:57:19,153 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-16 14:57:19,154 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：全国天气好
+2026-04-16 14:57:26,115 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: rag_summarize
+2026-04-16 14:57:26,115 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '扫地机器人在不同气温和湿度环境下的保养方法'}
+2026-04-16 14:57:35,830 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： rag_summarize调用成功
+2026-04-16 14:57:36,116 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 7条消息。
+2026-04-16 14:57:36,121 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：在南方回南天或潮湿环境中，应减少拖地频次，使用干拖模式，每日晾干机器人机身和耗材，并每周进行除湿处理；在北方干燥多灰环境中，需增大吸力档位，每日清理尘盒，每月深度清洁风道和滤网，拖地时调至中档出水量。
+2026-04-16 15:03:41,012 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 15:03:41,018 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：小ekt
+2026-04-16 15:07:47,209 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 15:07:47,219 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：小ekt
+2026-04-16 15:44:11,957 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 15:44:11,968 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：扫地机器人在我所在的地区的气温下如何保养
+2026-04-16 15:44:16,846 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 15:44:16,848 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 15:44:16,849 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 15:44:16,851 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 15:44:16,852 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：上海
+2026-04-16 15:44:20,989 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-16 15:44:20,990 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '上海'}
+2026-04-16 15:44:20,994 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-16 15:44:20,995 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-16 15:44:20,996 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：全国天气好
+2026-04-16 15:44:28,197 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: rag_summarize
+2026-04-16 15:44:28,198 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '扫地机器人在不同气温和湿度环境下如何保养'}
+2026-04-16 15:44:42,051 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： rag_summarize调用成功
+2026-04-16 15:44:42,053 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 7条消息。
+2026-04-16 15:44:42,053 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：在不同气温和湿度环境下，扫地机器人的保养需注意：南方潮湿环境应减少拖地频次，使用干拖模式，每日晾干机身和耗材，每周除湿；北方干燥多灰环境需增大吸力档位，每日清理尘盒，每月深度清洁风道和滤网，拖地时调至中档出水量；多尘或风沙大环境应每日清理尘盒和滤网，每周更换边刷，并关闭拖地功能以防灰尘与水混合结块。
+2026-04-16 16:24:11,042 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 16:24:11,044 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：今天天气如何
+2026-04-16 16:24:16,326 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 16:24:16,327 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 16:24:16,329 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 16:24:16,331 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 16:24:16,331 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：上海
+2026-04-16 16:24:20,290 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-16 16:24:20,292 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '上海'}
+2026-04-16 16:24:20,295 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-16 16:24:20,300 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-16 16:24:20,301 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：全国天气好
+2026-04-16 16:25:04,073 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 16:25:04,074 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：1
+2026-04-16 16:31:27,087 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 16:31:27,087 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我在哪个城市
+2026-04-16 16:31:30,583 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 16:31:30,583 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 16:31:30,584 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 16:31:30,620 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 16:31:30,620 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：上海
+2026-04-16 16:32:00,409 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 16:32:00,410 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我在哪个城市
+2026-04-16 16:32:04,090 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 16:32:04,091 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 16:32:04,092 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 16:32:04,127 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 16:32:04,128 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：上海
+2026-04-16 16:33:18,420 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 16:33:18,421 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：帮我生成我的使用报告
+2026-04-16 16:33:23,853 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_user_id
+2026-04-16 16:33:23,854 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 16:33:23,858 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_user_id调用成功
+2026-04-16 16:33:23,938 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 16:33:23,939 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：123456
+2026-04-16 16:33:28,063 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_month
+2026-04-16 16:33:28,064 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 16:33:28,065 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_month调用成功
+2026-04-16 16:33:28,122 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-16 16:33:28,126 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：5sss
+2026-04-16 16:33:34,675 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: fill_context_for_report
+2026-04-16 16:33:34,676 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 16:33:34,677 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： fill_context_for_report调用成功
+2026-04-16 16:33:34,978 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 7条消息。
+2026-04-16 16:33:34,978 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：fill_context_for_report已调用
+2026-04-16 16:33:38,750 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_current_month
+2026-04-16 16:33:38,751 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 16:33:38,751 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_current_month调用成功
+2026-04-16 16:33:40,695 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 9条消息。
+2026-04-16 16:33:40,695 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：Error: get_current_month is not a valid tool, try one of [rag_summarize, query_weather, get_city_name, get_user_id, get_month, fetch_external_data, fill_context_for_report].
+2026-04-16 16:33:46,719 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_month
+2026-04-16 16:33:46,722 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 16:33:46,725 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_month调用成功
+2026-04-16 16:33:46,785 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 11条消息。
+2026-04-16 16:33:46,785 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：5sss
+2026-04-16 16:33:54,682 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: fetch_external_data
+2026-04-16 16:33:54,682 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'userid': '123456', 'month': '2024-05'}
+2026-04-16 16:33:54,687 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： fetch_external_data调用成功
+2026-04-16 16:33:56,724 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 13条消息。
+2026-04-16 16:33:56,725 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：{"feature": "130㎡四居 | 三代同堂 | 通体砖", "efficiency": "覆盖率:90%\\n手动辅助清扫:0次/天\\n定时清扫使用率:90%", "consumables": "电池衰减:20%\\n边刷寿命:剩余15天", "comparison": "大户型中操作便捷性优于同类20%", "time": "2025-12"}
+2026-04-16 16:34:07,277 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: rag_summarize
+2026-04-16 16:34:07,278 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '扫地机器人电池衰减20%边刷寿命剩余15天的保养建议'}
+2026-04-16 16:34:30,038 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： rag_summarize调用成功
+2026-04-16 16:34:48,150 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 16:34:48,150 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：帮我生成2025年6月份的使用报告
+2026-04-16 16:34:54,606 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: fill_context_for_report
+2026-04-16 16:34:54,607 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 16:34:54,610 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： fill_context_for_report调用成功
+2026-04-16 16:34:54,916 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 16:34:54,917 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：fill_context_for_report已调用
+2026-04-16 16:34:58,690 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_user_id
+2026-04-16 16:34:58,690 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 16:34:58,691 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_user_id调用成功
+2026-04-16 16:34:58,750 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-16 16:34:58,750 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：1001
+2026-04-16 16:35:01,819 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_current_month
+2026-04-16 16:35:01,820 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 16:35:01,820 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_current_month调用成功
+2026-04-16 16:35:03,767 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 7条消息。
+2026-04-16 16:35:03,767 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：Error: get_current_month is not a valid tool, try one of [rag_summarize, query_weather, get_city_name, get_user_id, get_month, fetch_external_data, fill_context_for_report].
+2026-04-16 16:35:11,086 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: fetch_external_data
+2026-04-16 16:35:11,087 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'userid': '1001', 'month': '2025-06'}
+2026-04-16 16:35:11,090 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： fetch_external_data调用成功
+2026-04-16 16:35:13,237 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 9条消息。
+2026-04-16 16:35:13,255 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：{"feature": "130㎡四居 | 三代同堂 | 通体砖", "efficiency": "覆盖率:90%\\n手动辅助清扫:0次/天\\n定时清扫使用率:90%", "consumables": "电池衰减:20%\\n边刷寿命:剩余15天", "comparison": "大户型中操作便捷性优于同类20%", "time": "2025-12"}
+2026-04-16 16:35:17,983 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: rag_summarize
+2026-04-16 16:35:17,983 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '扫地机器人电池衰减和边刷更换建议'}
+2026-04-16 16:35:25,305 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： rag_summarize调用成功
+2026-04-16 16:35:26,597 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 11条消息。
+2026-04-16 16:35:26,598 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：边刷磨损至刷毛长度小于1cm时应立即更换，优质边刷使用寿命不少于3个月，建议选择可单独更换单边的机型。电池衰减方面，若机器人使用超过3年，出现吸力严重下降等问题，且维修费用超过新机价格的1/3，建议更换新机。
+2026-04-16 16:40:31,770 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 16:40:31,771 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我在哪儿
+2026-04-16 16:40:35,192 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 16:40:35,192 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 16:40:35,193 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 16:40:35,229 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 16:40:35,230 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：上海
+2026-04-16 16:44:43,339 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 16:44:43,340 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我在哪个城市
+2026-04-16 16:44:46,738 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 16:44:46,738 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 16:44:46,739 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 16:44:46,773 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 16:44:46,774 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：上海
+2026-04-16 16:51:20,929 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 16:51:20,930 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我在哪儿
+2026-04-16 16:51:24,702 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 16:51:24,702 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': '1001'}
+2026-04-16 16:51:27,716 - agent - WARNING -agent_tools.py:63 - IP定位API返回状态码: 429
+2026-04-16 16:51:27,719 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 16:51:27,754 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 16:51:27,755 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：上海
+2026-04-16 16:54:40,122 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 16:54:40,124 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我在哪儿
+2026-04-16 16:54:44,310 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 16:54:44,310 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': '1001'}
+2026-04-16 16:54:47,314 - agent - WARNING -agent_tools.py:63 - IP定位API返回状态码: 429
+2026-04-16 16:54:47,316 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 16:54:47,373 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 16:54:47,374 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：null
+2026-04-16 16:54:50,660 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_user_id
+2026-04-16 16:54:50,660 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-16 16:54:50,661 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_user_id调用成功
+2026-04-16 16:54:50,718 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-16 16:54:50,719 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：1001
+2026-04-16 16:54:54,649 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 16:54:54,649 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': '1001'}
+2026-04-16 16:54:57,644 - agent - WARNING -agent_tools.py:63 - IP定位API返回状态码: 429
+2026-04-16 16:54:57,646 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 16:54:57,703 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 7条消息。
+2026-04-16 16:54:57,703 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：null
+2026-04-16 16:57:36,340 - agent - WARNING -agent_tools.py:63 - IP定位API返回状态码: 429
+2026-04-16 17:02:36,752 - agent - INFO -agent_tools.py:75 - 通过IP定位获取到城市: Nanjing
+2026-04-16 17:02:51,588 - agent - INFO -agent_tools.py:75 - 通过IP定位获取到城市: Nanjing
+2026-04-16 17:06:14,712 - agent - INFO -agent_tools.py:75 - 通过IP定位获取到城市: Nanjing
+2026-04-16 17:09:15,514 - agent - INFO -agent_tools.py:71 - 通过IP定位获取到城市: 南京
+2026-04-16 17:59:29,278 - agent - INFO -agent_tools.py:57 - 尝试从 h 获取公网IP...
+2026-04-16 17:59:29,314 - agent - WARNING -agent_tools.py:67 - 从 h 获取IP失败: unknown url type: 'h'
+2026-04-16 17:59:29,314 - agent - INFO -agent_tools.py:57 - 尝试从 t 获取公网IP...
+2026-04-16 17:59:29,314 - agent - WARNING -agent_tools.py:67 - 从 t 获取IP失败: unknown url type: 't'
+2026-04-16 17:59:29,314 - agent - INFO -agent_tools.py:57 - 尝试从 t 获取公网IP...
+2026-04-16 17:59:29,314 - agent - WARNING -agent_tools.py:67 - 从 t 获取IP失败: unknown url type: 't'
+2026-04-16 17:59:29,315 - agent - INFO -agent_tools.py:57 - 尝试从 p 获取公网IP...
+2026-04-16 17:59:29,315 - agent - WARNING -agent_tools.py:67 - 从 p 获取IP失败: unknown url type: 'p'
+2026-04-16 17:59:29,315 - agent - INFO -agent_tools.py:57 - 尝试从 s 获取公网IP...
+2026-04-16 17:59:29,315 - agent - WARNING -agent_tools.py:67 - 从 s 获取IP失败: unknown url type: 's'
+2026-04-16 17:59:29,315 - agent - INFO -agent_tools.py:57 - 尝试从 : 获取公网IP...
+2026-04-16 17:59:29,315 - agent - WARNING -agent_tools.py:67 - 从 : 获取IP失败: unknown url type: ':'
+2026-04-16 17:59:29,315 - agent - INFO -agent_tools.py:57 - 尝试从 / 获取公网IP...
+2026-04-16 17:59:29,315 - agent - WARNING -agent_tools.py:67 - 从 / 获取IP失败: unknown url type: '/'
+2026-04-16 17:59:29,315 - agent - INFO -agent_tools.py:57 - 尝试从 / 获取公网IP...
+2026-04-16 17:59:29,315 - agent - WARNING -agent_tools.py:67 - 从 / 获取IP失败: unknown url type: '/'
+2026-04-16 17:59:29,315 - agent - INFO -agent_tools.py:57 - 尝试从 i 获取公网IP...
+2026-04-16 17:59:29,316 - agent - WARNING -agent_tools.py:67 - 从 i 获取IP失败: unknown url type: 'i'
+2026-04-16 17:59:29,316 - agent - INFO -agent_tools.py:57 - 尝试从 p 获取公网IP...
+2026-04-16 17:59:29,316 - agent - WARNING -agent_tools.py:67 - 从 p 获取IP失败: unknown url type: 'p'
+2026-04-16 17:59:29,316 - agent - INFO -agent_tools.py:57 - 尝试从 v 获取公网IP...
+2026-04-16 17:59:29,316 - agent - WARNING -agent_tools.py:67 - 从 v 获取IP失败: unknown url type: 'v'
+2026-04-16 17:59:29,316 - agent - INFO -agent_tools.py:57 - 尝试从 4 获取公网IP...
+2026-04-16 17:59:29,316 - agent - WARNING -agent_tools.py:67 - 从 4 获取IP失败: unknown url type: '4'
+2026-04-16 17:59:29,316 - agent - INFO -agent_tools.py:57 - 尝试从 . 获取公网IP...
+2026-04-16 17:59:29,316 - agent - WARNING -agent_tools.py:67 - 从 . 获取IP失败: unknown url type: '.'
+2026-04-16 17:59:29,316 - agent - INFO -agent_tools.py:57 - 尝试从 i 获取公网IP...
+2026-04-16 17:59:29,317 - agent - WARNING -agent_tools.py:67 - 从 i 获取IP失败: unknown url type: 'i'
+2026-04-16 17:59:29,317 - agent - INFO -agent_tools.py:57 - 尝试从 c 获取公网IP...
+2026-04-16 17:59:29,317 - agent - WARNING -agent_tools.py:67 - 从 c 获取IP失败: unknown url type: 'c'
+2026-04-16 17:59:29,317 - agent - INFO -agent_tools.py:57 - 尝试从 a 获取公网IP...
+2026-04-16 17:59:29,317 - agent - WARNING -agent_tools.py:67 - 从 a 获取IP失败: unknown url type: 'a'
+2026-04-16 17:59:29,317 - agent - INFO -agent_tools.py:57 - 尝试从 n 获取公网IP...
+2026-04-16 17:59:29,317 - agent - WARNING -agent_tools.py:67 - 从 n 获取IP失败: unknown url type: 'n'
+2026-04-16 17:59:29,317 - agent - INFO -agent_tools.py:57 - 尝试从 h 获取公网IP...
+2026-04-16 17:59:29,317 - agent - WARNING -agent_tools.py:67 - 从 h 获取IP失败: unknown url type: 'h'
+2026-04-16 17:59:29,317 - agent - INFO -agent_tools.py:57 - 尝试从 a 获取公网IP...
+2026-04-16 17:59:29,317 - agent - WARNING -agent_tools.py:67 - 从 a 获取IP失败: unknown url type: 'a'
+2026-04-16 17:59:29,317 - agent - INFO -agent_tools.py:57 - 尝试从 z 获取公网IP...
+2026-04-16 17:59:29,318 - agent - WARNING -agent_tools.py:67 - 从 z 获取IP失败: unknown url type: 'z'
+2026-04-16 17:59:29,318 - agent - INFO -agent_tools.py:57 - 尝试从 i 获取公网IP...
+2026-04-16 17:59:29,318 - agent - WARNING -agent_tools.py:67 - 从 i 获取IP失败: unknown url type: 'i'
+2026-04-16 17:59:29,318 - agent - INFO -agent_tools.py:57 - 尝试从 p 获取公网IP...
+2026-04-16 17:59:29,318 - agent - WARNING -agent_tools.py:67 - 从 p 获取IP失败: unknown url type: 'p'
+2026-04-16 17:59:29,318 - agent - INFO -agent_tools.py:57 - 尝试从 . 获取公网IP...
+2026-04-16 17:59:29,318 - agent - WARNING -agent_tools.py:67 - 从 . 获取IP失败: unknown url type: '.'
+2026-04-16 17:59:29,318 - agent - INFO -agent_tools.py:57 - 尝试从 c 获取公网IP...
+2026-04-16 17:59:29,318 - agent - WARNING -agent_tools.py:67 - 从 c 获取IP失败: unknown url type: 'c'
+2026-04-16 17:59:29,319 - agent - INFO -agent_tools.py:57 - 尝试从 o 获取公网IP...
+2026-04-16 17:59:29,319 - agent - WARNING -agent_tools.py:67 - 从 o 获取IP失败: unknown url type: 'o'
+2026-04-16 17:59:29,319 - agent - INFO -agent_tools.py:57 - 尝试从 m 获取公网IP...
+2026-04-16 17:59:29,319 - agent - WARNING -agent_tools.py:67 - 从 m 获取IP失败: unknown url type: 'm'
+2026-04-16 17:59:29,319 - agent - ERROR -agent_tools.py:70 - 所有IP查询源均失败
+2026-04-16 18:01:07,539 - agent - INFO -agent_tools.py:56 - 尝试从 h 获取公网IP...
+2026-04-16 18:01:07,572 - agent - WARNING -agent_tools.py:66 - 从 h 获取IP失败: unknown url type: 'h'
+2026-04-16 18:01:07,573 - agent - INFO -agent_tools.py:56 - 尝试从 t 获取公网IP...
+2026-04-16 18:01:07,573 - agent - WARNING -agent_tools.py:66 - 从 t 获取IP失败: unknown url type: 't'
+2026-04-16 18:01:07,573 - agent - INFO -agent_tools.py:56 - 尝试从 t 获取公网IP...
+2026-04-16 18:01:07,573 - agent - WARNING -agent_tools.py:66 - 从 t 获取IP失败: unknown url type: 't'
+2026-04-16 18:01:07,573 - agent - INFO -agent_tools.py:56 - 尝试从 p 获取公网IP...
+2026-04-16 18:01:07,573 - agent - WARNING -agent_tools.py:66 - 从 p 获取IP失败: unknown url type: 'p'
+2026-04-16 18:01:07,573 - agent - INFO -agent_tools.py:56 - 尝试从 s 获取公网IP...
+2026-04-16 18:01:07,573 - agent - WARNING -agent_tools.py:66 - 从 s 获取IP失败: unknown url type: 's'
+2026-04-16 18:01:07,573 - agent - INFO -agent_tools.py:56 - 尝试从 : 获取公网IP...
+2026-04-16 18:01:07,573 - agent - WARNING -agent_tools.py:66 - 从 : 获取IP失败: unknown url type: ':'
+2026-04-16 18:01:07,574 - agent - INFO -agent_tools.py:56 - 尝试从 / 获取公网IP...
+2026-04-16 18:01:07,574 - agent - WARNING -agent_tools.py:66 - 从 / 获取IP失败: unknown url type: '/'
+2026-04-16 18:01:07,574 - agent - INFO -agent_tools.py:56 - 尝试从 / 获取公网IP...
+2026-04-16 18:01:07,574 - agent - WARNING -agent_tools.py:66 - 从 / 获取IP失败: unknown url type: '/'
+2026-04-16 18:01:07,574 - agent - INFO -agent_tools.py:56 - 尝试从 i 获取公网IP...
+2026-04-16 18:01:07,574 - agent - WARNING -agent_tools.py:66 - 从 i 获取IP失败: unknown url type: 'i'
+2026-04-16 18:01:07,574 - agent - INFO -agent_tools.py:56 - 尝试从 p 获取公网IP...
+2026-04-16 18:01:07,574 - agent - WARNING -agent_tools.py:66 - 从 p 获取IP失败: unknown url type: 'p'
+2026-04-16 18:01:07,574 - agent - INFO -agent_tools.py:56 - 尝试从 v 获取公网IP...
+2026-04-16 18:01:07,574 - agent - WARNING -agent_tools.py:66 - 从 v 获取IP失败: unknown url type: 'v'
+2026-04-16 18:01:07,574 - agent - INFO -agent_tools.py:56 - 尝试从 4 获取公网IP...
+2026-04-16 18:01:07,574 - agent - WARNING -agent_tools.py:66 - 从 4 获取IP失败: unknown url type: '4'
+2026-04-16 18:01:07,575 - agent - INFO -agent_tools.py:56 - 尝试从 . 获取公网IP...
+2026-04-16 18:01:07,575 - agent - WARNING -agent_tools.py:66 - 从 . 获取IP失败: unknown url type: '.'
+2026-04-16 18:01:07,575 - agent - INFO -agent_tools.py:56 - 尝试从 i 获取公网IP...
+2026-04-16 18:01:07,575 - agent - WARNING -agent_tools.py:66 - 从 i 获取IP失败: unknown url type: 'i'
+2026-04-16 18:01:07,575 - agent - INFO -agent_tools.py:56 - 尝试从 c 获取公网IP...
+2026-04-16 18:01:07,575 - agent - WARNING -agent_tools.py:66 - 从 c 获取IP失败: unknown url type: 'c'
+2026-04-16 18:01:07,575 - agent - INFO -agent_tools.py:56 - 尝试从 a 获取公网IP...
+2026-04-16 18:01:07,575 - agent - WARNING -agent_tools.py:66 - 从 a 获取IP失败: unknown url type: 'a'
+2026-04-16 18:01:07,575 - agent - INFO -agent_tools.py:56 - 尝试从 n 获取公网IP...
+2026-04-16 18:01:07,575 - agent - WARNING -agent_tools.py:66 - 从 n 获取IP失败: unknown url type: 'n'
+2026-04-16 18:01:07,575 - agent - INFO -agent_tools.py:56 - 尝试从 h 获取公网IP...
+2026-04-16 18:01:07,576 - agent - WARNING -agent_tools.py:66 - 从 h 获取IP失败: unknown url type: 'h'
+2026-04-16 18:01:07,576 - agent - INFO -agent_tools.py:56 - 尝试从 a 获取公网IP...
+2026-04-16 18:01:07,576 - agent - WARNING -agent_tools.py:66 - 从 a 获取IP失败: unknown url type: 'a'
+2026-04-16 18:01:07,576 - agent - INFO -agent_tools.py:56 - 尝试从 z 获取公网IP...
+2026-04-16 18:01:07,576 - agent - WARNING -agent_tools.py:66 - 从 z 获取IP失败: unknown url type: 'z'
+2026-04-16 18:01:07,576 - agent - INFO -agent_tools.py:56 - 尝试从 i 获取公网IP...
+2026-04-16 18:01:07,576 - agent - WARNING -agent_tools.py:66 - 从 i 获取IP失败: unknown url type: 'i'
+2026-04-16 18:01:07,576 - agent - INFO -agent_tools.py:56 - 尝试从 p 获取公网IP...
+2026-04-16 18:01:07,577 - agent - WARNING -agent_tools.py:66 - 从 p 获取IP失败: unknown url type: 'p'
+2026-04-16 18:01:07,577 - agent - INFO -agent_tools.py:56 - 尝试从 . 获取公网IP...
+2026-04-16 18:01:07,577 - agent - WARNING -agent_tools.py:66 - 从 . 获取IP失败: unknown url type: '.'
+2026-04-16 18:01:07,577 - agent - INFO -agent_tools.py:56 - 尝试从 c 获取公网IP...
+2026-04-16 18:01:07,577 - agent - WARNING -agent_tools.py:66 - 从 c 获取IP失败: unknown url type: 'c'
+2026-04-16 18:01:07,577 - agent - INFO -agent_tools.py:56 - 尝试从 o 获取公网IP...
+2026-04-16 18:01:07,577 - agent - WARNING -agent_tools.py:66 - 从 o 获取IP失败: unknown url type: 'o'
+2026-04-16 18:01:07,577 - agent - INFO -agent_tools.py:56 - 尝试从 m 获取公网IP...
+2026-04-16 18:01:07,577 - agent - WARNING -agent_tools.py:66 - 从 m 获取IP失败: unknown url type: 'm'
+2026-04-16 18:01:07,577 - agent - ERROR -agent_tools.py:69 - 所有IP查询源均失败
+2026-04-16 21:42:16,099 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 21:42:16,101 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我当前所在地方是哪儿
+2026-04-16 21:42:19,332 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 21:42:19,333 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': '1001'}
+2026-04-16 21:42:19,493 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 21:42:19,496 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 21:42:19,496 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：宿迁市
+2026-04-16 21:50:58,348 - agent - ERROR -agent_tools.py:121 - 获取位置失败: _gaode_get() takes 1 positional argument but 2 were given
+2026-04-16 21:51:50,191 - agent - ERROR -agent_tools.py:121 - 获取位置失败: _gaode_get() takes 1 positional argument but 2 were given
+2026-04-16 21:58:45,408 - agent - INFO -agent_tools.py:139 - 获取位置成功 (district): 未知区县
+2026-04-16 22:01:18,337 - agent - INFO -agent_tools.py:139 - 获取位置成功 (street): 江苏省宿迁市未知区县
+2026-04-16 22:02:47,562 - agent - INFO -agent_tools.py:140 - 获取位置成功 (street): 江苏省宿迁市未知区县
+2026-04-16 22:03:40,960 - agent - INFO -agent_tools.py:140 - 获取位置成功 (district): 未知区县
+2026-04-16 22:06:46,719 - agent - INFO -agent_tools.py:138 - 获取位置成功 (district): 中华人民共和国
+2026-04-16 22:09:21,817 - agent - ERROR -agent_tools.py:143 - 获取位置失败: _gaode_get() missing 1 required positional argument: 'params'
+2026-04-16 22:11:22,592 - agent - INFO -agent_tools.py:139 - 获取位置成功 (district): 宿迁市
+2026-04-16 22:14:43,337 - agent - INFO -agent_tools.py:149 - 获取位置成功 (district): 宿城区
+2026-04-16 22:15:03,726 - agent - INFO -agent_tools.py:149 - 获取位置成功 (district): 宿城区
+2026-04-16 22:16:36,196 - agent - INFO -agent_tools.py:149 - 获取位置成功 (street): 江苏省宿迁市宿城区
+2026-04-16 22:28:36,190 - agent - INFO -agent_tools.py:158 - 获取位置成功 (street): 江苏省宿迁市宿城区
+2026-04-16 22:30:04,831 - agent - INFO -agent_tools.py:158 - 获取位置成功 (district): 江苏省宿迁市宿城区
+2026-04-16 22:35:13,007 - agent - INFO -agent_tools.py:194 - 获取位置成功 (district): 江苏省宿迁市宿城区
+2026-04-16 22:36:57,998 - agent - INFO -agent_tools.py:194 - 获取位置成功 (city): 宿迁市
+2026-04-16 22:36:58,157 - agent - INFO -agent_tools.py:69 - 成功获取宿迁市天气信息
+2026-04-16 22:40:34,348 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-16 22:40:34,352 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：根据我所在地区的需要如何保养机器人
+2026-04-16 22:40:39,966 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-16 22:40:39,968 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': '1001'}
+2026-04-16 22:40:40,777 - agent - INFO -agent_tools.py:194 - 获取位置成功 (city): 宿迁市
+2026-04-16 22:40:40,779 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-16 22:40:40,827 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-16 22:40:40,827 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：宿迁市
+2026-04-16 22:40:46,403 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-16 22:40:46,403 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '宿迁市'}
+2026-04-16 22:40:46,581 - agent - INFO -agent_tools.py:69 - 成功获取宿迁市天气信息
+2026-04-16 22:40:46,582 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-16 22:40:47,582 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-16 22:40:47,582 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：【宿迁市天气】
+日期: 2026-04-16
+白天: 阴 21℃
+夜间: 晴 13℃
+风向: 东 1-3级
+
+【明天预报】
+日期: 2026-04-17
+天气: 阴 14~25℃
+2026-04-16 22:40:54,416 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: rag_summarize
+2026-04-16 22:40:54,418 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '扫地机器人在春季阴天、温度适中、湿度较低环境下的保养方法'}
+2026-04-16 22:41:02,799 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： rag_summarize调用成功
+2026-04-16 22:41:08,962 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 7条消息。
+2026-04-16 22:41:08,962 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：在春季阴天、温度适中、湿度较低环境下，扫地机器人应每日使用后用干软布擦拭机身外壳，清理防撞条缝隙中的毛发和线头；每日检查边刷旋转是否卡顿，及时清理以防电机烧毁；若为扫拖一体机型，日常使用后应将清扫模式调至“待机”以减少电量消耗，并每月检查拖地模组接口是否清洁、连接顺畅。

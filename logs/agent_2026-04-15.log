@@ -1,0 +1,35 @@
+2026-04-15 16:03:28,947 - agent - ERROR -prompt_loader.py:19 - [load_system_prompt]在D:\PycharmProject\AgentProject\prompts/main_prompt.txt中找不到文件
+2026-04-15 18:04:47,558 - agent - ERROR -vector_store.py:84 - [加载知识库]{path}加载失败：
+2026-04-15 18:04:47,564 - agent - ERROR -vector_store.py:84 - [加载知识库]{path}加载失败：
+2026-04-15 18:04:47,568 - agent - ERROR -vector_store.py:84 - [加载知识库]{path}加载失败：
+2026-04-15 18:04:47,572 - agent - ERROR -vector_store.py:84 - [加载知识库]{path}加载失败：
+2026-04-15 18:04:47,576 - agent - ERROR -vector_store.py:84 - [加载知识库]{path}加载失败：
+2026-04-15 18:04:47,580 - agent - ERROR -vector_store.py:84 - [加载知识库]{path}加载失败：
+2026-04-15 18:06:29,379 - agent - ERROR -vector_store.py:84 - [加载知识库]D:\PycharmProject\AgentProject\data\扫地机器人100问.pdf加载失败：`pypdf` package not found, please install it with `pip install pypdf`
+2026-04-15 18:06:29,382 - agent - ERROR -vector_store.py:84 - [加载知识库]D:\PycharmProject\AgentProject\data\扫地机器人100问2.txt加载失败：Error loading D:\PycharmProject\AgentProject\data\扫地机器人100问2.txt
+2026-04-15 18:06:29,385 - agent - ERROR -vector_store.py:84 - [加载知识库]D:\PycharmProject\AgentProject\data\扫拖一体机器人100问.txt加载失败：Error loading D:\PycharmProject\AgentProject\data\扫拖一体机器人100问.txt
+2026-04-15 18:06:29,389 - agent - ERROR -vector_store.py:84 - [加载知识库]D:\PycharmProject\AgentProject\data\维护保养.txt加载失败：Error loading D:\PycharmProject\AgentProject\data\维护保养.txt
+2026-04-15 18:06:29,392 - agent - ERROR -vector_store.py:84 - [加载知识库]D:\PycharmProject\AgentProject\data\选购指南.txt加载失败：Error loading D:\PycharmProject\AgentProject\data\选购指南.txt
+2026-04-15 18:06:29,394 - agent - ERROR -vector_store.py:84 - [加载知识库]D:\PycharmProject\AgentProject\data\鞋码推荐.txt加载失败：Error loading D:\PycharmProject\AgentProject\data\鞋码推荐.txt
+2026-04-15 18:10:28,075 - agent - ERROR -vector_store.py:84 - [加载知识库]D:\PycharmProject\AgentProject\data\扫地机器人100问.pdf加载失败：'Dimension' object is not callable
+2026-04-15 18:10:28,077 - agent - ERROR -vector_store.py:84 - [加载知识库]D:\PycharmProject\AgentProject\data\扫地机器人100问2.txt加载失败：'Dimension' object is not callable
+2026-04-15 18:10:28,080 - agent - ERROR -vector_store.py:84 - [加载知识库]D:\PycharmProject\AgentProject\data\扫拖一体机器人100问.txt加载失败：'Dimension' object is not callable
+2026-04-15 18:10:28,082 - agent - ERROR -vector_store.py:84 - [加载知识库]D:\PycharmProject\AgentProject\data\维护保养.txt加载失败：'Dimension' object is not callable
+2026-04-15 18:10:28,084 - agent - ERROR -vector_store.py:84 - [加载知识库]D:\PycharmProject\AgentProject\data\选购指南.txt加载失败：'Dimension' object is not callable
+2026-04-15 18:10:28,086 - agent - ERROR -vector_store.py:84 - [加载知识库]D:\PycharmProject\AgentProject\data\鞋码推荐.txt加载失败：'Dimension' object is not callable
+2026-04-15 18:13:09,454 - agent - INFO -vector_store.py:81 - [加载知识库]D:\PycharmProject\AgentProject\data\扫地机器人100问.pdf成功
+2026-04-15 18:13:20,147 - agent - INFO -vector_store.py:81 - [加载知识库]D:\PycharmProject\AgentProject\data\扫地机器人100问2.txt成功
+2026-04-15 18:13:43,353 - agent - INFO -vector_store.py:81 - [加载知识库]D:\PycharmProject\AgentProject\data\扫拖一体机器人100问.txt成功
+2026-04-15 18:14:03,003 - agent - INFO -vector_store.py:81 - [加载知识库]D:\PycharmProject\AgentProject\data\维护保养.txt成功
+2026-04-15 18:14:15,959 - agent - INFO -vector_store.py:81 - [加载知识库]D:\PycharmProject\AgentProject\data\选购指南.txt成功
+2026-04-15 18:14:18,788 - agent - INFO -vector_store.py:81 - [加载知识库]D:\PycharmProject\AgentProject\data\鞋码推荐.txt成功
+2026-04-15 21:30:42,959 - agent - INFO -vector_store.py:66 - 文件D:\PycharmProject\AgentProject\data\扫地机器人100问.pdf已经存在
+2026-04-15 21:30:42,964 - agent - INFO -vector_store.py:66 - 文件D:\PycharmProject\AgentProject\data\扫地机器人100问2.txt已经存在
+2026-04-15 21:30:42,967 - agent - INFO -vector_store.py:66 - 文件D:\PycharmProject\AgentProject\data\扫拖一体机器人100问.txt已经存在
+2026-04-15 21:30:42,970 - agent - INFO -vector_store.py:66 - 文件D:\PycharmProject\AgentProject\data\维护保养.txt已经存在
+2026-04-15 21:30:42,974 - agent - INFO -vector_store.py:66 - 文件D:\PycharmProject\AgentProject\data\选购指南.txt已经存在
+2026-04-15 21:30:42,978 - agent - INFO -vector_store.py:66 - 文件D:\PycharmProject\AgentProject\data\鞋码推荐.txt已经存在
+2026-04-15 22:48:49,175 - agent - ERROR -agent_tools.py:63 - 没有该用户
+2026-04-15 22:49:30,867 - agent - ERROR -agent_tools.py:63 - 没有该用户
+2026-04-15 22:50:04,508 - agent - ERROR -agent_tools.py:63 - 没有该用户
+2026-04-15 22:51:24,002 - agent - ERROR -agent_tools.py:63 - 没有该用户

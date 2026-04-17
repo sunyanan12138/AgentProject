@@ -1,0 +1,594 @@
+2026-04-17 10:53:07,267 - agent - ERROR -app.py:543 - 对话处理失败: 'list' object has no attribute 'strip'
+Traceback (most recent call last):
+  File "D:\PycharmProject\AgentProject\app.py", line 531, in <module>
+    for _ in capture(res_stream, response_chunks, response_placeholder):
+             ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\app.py", line 520, in capture
+    for chunk in generator:
+                 ^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\agent\react_agent.py", line 32, in execute_stream
+    yield latest_message.content.strip() + "\n"
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'strip'
+2026-04-17 10:54:13,910 - agent - ERROR -app.py:543 - 对话处理失败: 'list' object has no attribute 'strip'
+Traceback (most recent call last):
+  File "D:\PycharmProject\AgentProject\app.py", line 531, in <module>
+    for _ in capture(res_stream, response_chunks, response_placeholder):
+             ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\app.py", line 520, in capture
+    for chunk in generator:
+                 ^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\agent\react_agent.py", line 32, in execute_stream
+    yield latest_message.content.strip() + "\n"
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'strip'
+2026-04-17 11:00:48,428 - agent - ERROR -app.py:544 - 对话处理失败: 'list' object has no attribute 'strip'
+Traceback (most recent call last):
+  File "D:\PycharmProject\AgentProject\app.py", line 532, in <module>
+    for _ in capture(res_stream, response_chunks, response_placeholder):
+             ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\app.py", line 521, in capture
+    for chunk in generator:
+                 ^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\agent\react_agent.py", line 32, in execute_stream
+    yield latest_message.content.strip() + "\n"
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'strip'
+2026-04-17 11:04:15,700 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 11:04:15,714 - agent - ERROR -app.py:544 - 对话处理失败: 'list' object has no attribute 'strip'
+Traceback (most recent call last):
+  File "D:\PycharmProject\AgentProject\app.py", line 532, in <module>
+    for _ in capture(res_stream, response_chunks, response_placeholder):
+             ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\app.py", line 521, in capture
+    for chunk in generator:
+                 ^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\agent\react_agent.py", line 79, in execute_stream
+    for chunk in self.agent.stream(input_dict, stream_mode="values", context={"report": False}):
+                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2736, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 167, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 126, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 400, in invoke
+    ret = self.func(*args, **kwargs)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langchain\agents\middleware\types.py", line 1056, in wrapped
+    return func(state, runtime)  # type: ignore[return-value]
+  File "D:\PycharmProject\AgentProject\agent\tools\middleware.py", line 36, in log_before_model
+    logger.debug(f"[log_before_model]{type(state['messages'][-1]).__name__}消息列表：{state['messages'][-1].content.strip()}")
+                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'strip'
+During task with name 'log_before_model.before_model' and id '6256379d-a34c-d7af-e8e9-bf8c0339a6ea'
+2026-04-17 11:04:31,416 - agent - ERROR -app.py:482 - 知识库重建失败: 'StructuredTool' object has no attribute 'vector_store'
+Traceback (most recent call last):
+  File "D:\PycharmProject\AgentProject\app.py", line 477, in <module>
+    rag_service.vector_store.reset_store(clear_md5=True)
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\pydantic\main.py", line 1042, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'StructuredTool' object has no attribute 'vector_store'
+2026-04-17 11:06:10,050 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 11:06:10,053 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我在哪儿
+2026-04-17 11:06:14,287 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-17 11:06:14,287 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': 'unknown', 'detail_level': 'city'}
+2026-04-17 11:06:15,087 - agent - INFO -agent_tools.py:178 - 获取位置成功 (city): 宿迁市
+2026-04-17 11:06:15,087 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-17 11:06:15,133 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-17 11:06:15,134 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：宿迁市
+2026-04-17 11:09:30,416 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 11:09:30,421 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我在哪儿
+2026-04-17 11:09:34,244 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-17 11:09:34,244 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': 'unknown', 'detail_level': 'city'}
+2026-04-17 11:09:35,000 - agent - INFO -agent_tools.py:178 - 获取位置成功 (city): 宿迁市
+2026-04-17 11:09:35,001 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-17 11:09:35,048 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-17 11:09:35,051 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：宿迁市
+2026-04-17 11:17:52,190 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 11:17:52,190 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我在哪儿
+2026-04-17 11:17:56,025 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-17 11:17:56,025 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': 'unknown', 'detail_level': 'city'}
+2026-04-17 11:17:56,754 - agent - INFO -agent_tools.py:178 - 获取位置成功 (city): 宿迁市
+2026-04-17 11:17:56,755 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-17 11:17:56,801 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-17 11:17:56,802 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：宿迁市
+2026-04-17 11:31:28,473 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 11:31:28,474 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我在哪儿
+2026-04-17 11:31:33,665 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-17 11:31:33,666 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': 'unknown'}
+2026-04-17 11:31:34,423 - agent - INFO -agent_tools.py:178 - 获取位置成功 (city): 宿迁市
+2026-04-17 11:31:34,423 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-17 11:31:34,472 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-17 11:31:34,472 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：宿迁市
+2026-04-17 11:44:06,289 - agent - ERROR -app.py:277 - 对话处理失败: 'list' object has no attribute 'strip'
+Traceback (most recent call last):
+  File "D:\PycharmProject\AgentProject\app.py", line 265, in <module>
+    for _ in capture_chunk(res_stream, response_chunks, response_placeholder):
+             ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\app.py", line 252, in capture_chunk
+    for chunk in generator:
+                 ^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\agent\react_agent.py", line 32, in execute_stream
+    yield latest_message.content.strip() + "\n"
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'strip'
+2026-04-17 11:45:54,183 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 11:45:54,184 - agent - ERROR -app.py:277 - 对话处理失败: 'list' object has no attribute 'strip'
+Traceback (most recent call last):
+  File "D:\PycharmProject\AgentProject\app.py", line 265, in <module>
+    for _ in capture_chunk(res_stream, response_chunks, response_placeholder):
+             ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\app.py", line 252, in capture_chunk
+    for chunk in generator:
+                 ^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\agent\react_agent.py", line 76, in execute_stream
+    for chunk in self.agent.stream(input_dict, stream_mode="values", context={"report": False}):
+                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2736, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 167, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 126, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 400, in invoke
+    ret = self.func(*args, **kwargs)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langchain\agents\middleware\types.py", line 1056, in wrapped
+    return func(state, runtime)  # type: ignore[return-value]
+  File "D:\PycharmProject\AgentProject\agent\tools\middleware.py", line 36, in log_before_model
+    logger.debug(f"[log_before_model]{type(state['messages'][-1]).__name__}消息列表：{state['messages'][-1].content.strip()}")
+                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'strip'
+During task with name 'log_before_model.before_model' and id 'fe12b108-d12d-98e4-d74a-09914ec1340b'
+2026-04-17 11:47:42,192 - agent - INFO -middleware.py:92 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 11:47:42,192 - agent - DEBUG -middleware.py:95 - [log_before_model]HumanMessage消息内容：
+2026-04-17 11:48:14,427 - agent - INFO -middleware.py:92 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 11:48:14,428 - agent - DEBUG -middleware.py:95 - [log_before_model]HumanMessage消息内容：
+2026-04-17 11:51:18,564 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 11:51:18,565 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：扫地机器人在我所在的地区的气温下如何保养
+2026-04-17 11:51:24,926 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-17 11:51:24,926 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': '12345', 'detail_level': 'city'}
+2026-04-17 11:51:25,738 - agent - INFO -agent_tools.py:178 - 获取位置成功 (city): 宿迁市
+2026-04-17 11:51:25,739 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-17 11:51:25,742 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-17 11:51:25,742 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：宿迁市
+2026-04-17 11:51:31,796 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-17 11:51:31,797 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '宿迁市'}
+2026-04-17 11:51:31,972 - agent - INFO -agent_tools.py:68 - 成功获取宿迁市天气信息
+2026-04-17 11:51:31,973 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-17 11:51:31,974 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-17 11:51:31,975 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：【宿迁市天气】
+日期: 2026-04-17
+白天: 晴 23℃
+夜间: 晴 13℃
+风向: 西北 1-3级
+
+【明天预报】
+日期: 2026-04-18
+天气: 晴 12~26℃
+2026-04-17 11:51:38,647 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: rag_summarize
+2026-04-17 11:51:38,647 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '扫地机器人在春秋季温和干燥气候下的保养方法'}
+2026-04-17 11:51:52,997 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： rag_summarize调用成功
+2026-04-17 11:51:52,998 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 7条消息。
+2026-04-17 11:51:52,999 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：春秋季温和干燥气候下，扫地机器人应每日使用后用干软布擦拭机身外壳，及时清理防撞条缝隙的毛发和线头；每日清理尘盒，每月对风道和滤网进行深度清洁；若使用拖地功能，可调至中档出水量，并在拖地后及时清理底部水渍。
+2026-04-17 11:53:34,221 - agent - INFO -middleware.py:92 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 11:53:34,229 - agent - DEBUG -middleware.py:95 - [log_before_model]HumanMessage消息内容：
+2026-04-17 11:53:50,050 - agent - ERROR -app.py:278 - 对话处理失败: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Max retries exceeded with url: /api/v1/services/aigc/text-generation/generation (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+Traceback (most recent call last):
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\urllib3\connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+        sock=sock,
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+    )
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\urllib3\connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\urllib3\util\ssl_.py", line 483, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\urllib3\util\ssl_.py", line 527, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sun\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\sun\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\sun\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\requests\adapters.py", line 645, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\urllib3\util\retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Max retries exceeded with url: /api/v1/services/aigc/text-generation/generation (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\PycharmProject\AgentProject\app.py", line 266, in <module>
+    for _ in capture_chunk(res_stream, response_chunks, response_placeholder):
+             ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\app.py", line 252, in capture_chunk
+    for chunk in generator:
+                 ^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\agent\react_agent.py", line 76, in execute_stream
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2736, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 167, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 126, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 400, in invoke
+    ret = self.func(*args, **kwargs)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langchain\agents\factory.py", line 1313, in model_node
+    result = wrap_model_call_handler(request, _execute_model_sync)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langchain\agents\factory.py", line 265, in normalized_single
+    return _to_composed_result(single_handler(request, handler))
+                               ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langsmith\run_helpers.py", line 769, in wrapper
+    function_result = run_container["context"].run(
+        func, *args, **kwargs
+    )
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langchain\agents\middleware\types.py", line 1703, in wrapped
+    return handler(request)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langchain\agents\factory.py", line 1282, in _execute_model_sync
+    output = model_.invoke(messages)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 5695, in invoke
+    return self.bound.invoke(
+           ~~~~~~~~~~~~~~~~~^
+        input,
+        ^^^^^^
+        self._merge_configs(config),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        **{**self.kwargs, **kwargs},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 454, in invoke
+    self.generate_prompt(
+    ~~~~~~~~~~~~~~~~~~~~^
+        [self._convert_input(input)],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ).generations[0][0],
+    ^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1185, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 995, in generate
+    self._generate_with_cache(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        m,
+        ^^
+    ...<2 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1297, in _generate_with_cache
+    result = self._generate(
+        messages, stop=stop, run_manager=run_manager, **kwargs
+    )
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langchain_community\chat_models\tongyi.py", line 669, in _generate
+    resp = self.completion_with_retry(**params)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langchain_community\chat_models\tongyi.py", line 540, in completion_with_retry
+    return _completion_with_retry(**kwargs)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\tenacity\__init__.py", line 331, in wrapped_f
+    return copy(f, *args, **kw)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\sun\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\sun\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\langchain_community\chat_models\tongyi.py", line 537, in _completion_with_retry
+    resp = self.client.call(**_kwargs)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\dashscope\aigc\generation.py", line 181, in call
+    response = super().call(
+        model=model,
+    ...<6 lines>...
+        **parameters,
+    )
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\dashscope\client\base_api.py", line 515, in call
+    return request.call()
+           ~~~~~~~~~~~~^^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\dashscope\api_entities\http_request.py", line 143, in call
+    output = next(response)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\dashscope\api_entities\http_request.py", line 501, in _handle_request
+    raise e
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\dashscope\api_entities\http_request.py", line 475, in _handle_request
+    response = session.post(
+        url=self.url,
+    ...<3 lines>...
+        timeout=self.timeout,
+    )
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\requests\sessions.py", line 640, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\requests\sessions.py", line 592, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\requests\sessions.py", line 706, in send
+    r = adapter.send(request, **kwargs)
+  File "D:\PycharmProject\AgentProject\.venv\Lib\site-packages\requests\adapters.py", line 676, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Max retries exceeded with url: /api/v1/services/aigc/text-generation/generation (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+During task with name 'model' and id 'a9cd8be6-e90b-3cc4-ed74-8c1517bbea7b'
+2026-04-17 12:02:48,533 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 12:02:48,533 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我在哪儿
+2026-04-17 12:02:52,425 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-17 12:02:52,426 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': '12345', 'detail_level': 'city'}
+2026-04-17 12:02:53,240 - agent - INFO -agent_tools.py:178 - 获取位置成功 (city): 宿迁市
+2026-04-17 12:02:53,240 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-17 12:02:53,243 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-17 12:02:53,243 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：宿迁市
+2026-04-17 12:03:53,179 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 12:03:53,180 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我在哪儿
+2026-04-17 12:03:59,669 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-17 12:03:59,670 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': 'unknown'}
+2026-04-17 12:04:00,805 - agent - INFO -agent_tools.py:178 - 获取位置成功 (city): 宿迁市
+2026-04-17 12:04:00,807 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-17 12:04:00,812 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-17 12:04:00,813 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：宿迁市
+2026-04-17 12:11:46,174 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 12:11:46,175 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我在哪儿
+2026-04-17 12:11:53,023 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-17 12:11:53,023 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': 'unknown', 'detail_level': 'city'}
+2026-04-17 12:11:53,790 - agent - INFO -agent_tools.py:178 - 获取位置成功 (city): 宿迁市
+2026-04-17 12:11:53,790 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-17 12:11:53,793 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-17 12:11:53,793 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：宿迁市
+2026-04-17 12:12:33,676 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 12:12:33,677 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我是谁
+2026-04-17 12:12:38,989 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_user_id
+2026-04-17 12:12:38,990 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {}
+2026-04-17 12:12:38,991 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_user_id调用成功
+2026-04-17 12:12:38,993 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-17 12:12:38,993 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：1001
+2026-04-17 12:13:14,137 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 12:13:14,137 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我的地方如何保养机器人
+2026-04-17 12:13:28,397 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-17 12:13:28,397 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': 'user123'}
+2026-04-17 12:13:29,233 - agent - INFO -agent_tools.py:178 - 获取位置成功 (city): 宿迁市
+2026-04-17 12:13:29,234 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-17 12:13:29,237 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-17 12:13:29,237 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：宿迁市
+2026-04-17 12:13:33,610 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-17 12:13:33,610 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '宿迁市'}
+2026-04-17 12:13:33,778 - agent - INFO -agent_tools.py:68 - 成功获取宿迁市天气信息
+2026-04-17 12:13:33,779 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-17 12:13:33,789 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-17 12:13:33,792 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：【宿迁市天气】
+日期: 2026-04-17
+白天: 晴 23℃
+夜间: 晴 13℃
+风向: 西北 1-3级
+
+【明天预报】
+日期: 2026-04-18
+天气: 晴 12~26℃
+2026-04-17 12:13:41,179 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: rag_summarize
+2026-04-17 12:13:41,179 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'question': '春季干燥多尘环境下扫地机器人保养要点'}
+2026-04-17 12:13:59,213 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： rag_summarize调用成功
+2026-04-17 12:13:59,215 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 7条消息。
+2026-04-17 12:13:59,216 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：春季干燥多尘环境下，扫地机器人保养要点包括：每日使用后用干软布擦拭机身外壳，及时清理防撞条缝隙的毛发和线头；每次清扫后倾倒尘盒垃圾，避免细菌滋生和异味；每日检查边刷旋转是否卡顿，卡顿时立即停机清理；每周用软毛刷清理灰尘传感器，防止吸力异常；若在粗糙地面清扫后，及时清除机身底部泥沙，防止轮组磨损。
+2026-04-17 12:22:45,165 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 12:22:45,166 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我在哪儿
+2026-04-17 12:22:49,412 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-17 12:22:49,412 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': '1001'}
+2026-04-17 12:22:50,151 - agent - INFO -agent_tools.py:178 - 获取位置成功 (city): 宿迁市
+2026-04-17 12:22:50,151 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-17 12:23:40,380 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 12:23:40,545 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我在哪儿
+2026-04-17 12:23:49,669 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-17 12:23:49,670 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': 'unknown', 'detail_level': 'city'}
+2026-04-17 12:23:50,451 - agent - INFO -agent_tools.py:178 - 获取位置成功 (city): 宿迁市
+2026-04-17 12:23:50,452 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-17 12:23:50,455 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-17 12:23:50,455 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：宿迁市
+2026-04-17 12:25:19,394 - agent - ERROR -app.py:267 - 对话处理失败: ReactAgent.execute_stream() got an unexpected keyword argument 'messages'
+Traceback (most recent call last):
+  File "D:\PycharmProject\AgentProject\app.py", line 251, in <module>
+    res = st.session_state["agent"].execute_stream(prompt, messages=current_messages[:-1])
+TypeError: ReactAgent.execute_stream() got an unexpected keyword argument 'messages'
+2026-04-17 13:03:21,605 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 13:03:21,608 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我在哪儿
+2026-04-17 13:03:26,663 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-17 13:03:26,663 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': 'unknown', 'detail_level': 'city'}
+2026-04-17 13:03:27,454 - agent - INFO -agent_tools.py:178 - 获取位置成功 (city): 宿迁市
+2026-04-17 13:03:27,454 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-17 13:03:27,457 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-17 13:03:27,457 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：宿迁市
+2026-04-17 13:03:47,907 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 13:03:47,908 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我这天气咋样
+2026-04-17 13:03:53,978 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-17 13:03:53,981 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': '12345'}
+2026-04-17 13:03:55,039 - agent - INFO -agent_tools.py:178 - 获取位置成功 (city): 宿迁市
+2026-04-17 13:03:55,049 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-17 13:03:55,315 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-17 13:03:55,355 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：宿迁市
+2026-04-17 13:04:00,422 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-17 13:04:00,423 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '宿迁市'}
+2026-04-17 13:04:00,613 - agent - INFO -agent_tools.py:68 - 成功获取宿迁市天气信息
+2026-04-17 13:04:00,614 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-17 13:04:00,618 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-17 13:04:00,618 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：【宿迁市天气】
+日期: 2026-04-17
+白天: 晴 23℃
+夜间: 晴 13℃
+风向: 西北 1-3级
+
+【明天预报】
+日期: 2026-04-18
+天气: 晴 12~26℃
+2026-04-17 13:13:25,197 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 13:13:25,198 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我在哪儿
+2026-04-17 13:13:29,008 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-17 13:13:29,009 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': 'unknown', 'detail_level': 'city'}
+2026-04-17 13:13:29,803 - agent - INFO -agent_tools.py:178 - 获取位置成功 (city): 宿迁市
+2026-04-17 13:13:29,804 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-17 13:13:29,849 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-17 13:13:29,850 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：宿迁市
+2026-04-17 13:16:15,252 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 13:16:15,253 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我在哪儿
+2026-04-17 13:16:18,940 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-17 13:16:18,940 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': 'unknown', 'detail_level': 'city'}
+2026-04-17 13:16:19,690 - agent - INFO -agent_tools.py:178 - 获取位置成功 (city): 宿迁市
+2026-04-17 13:16:19,691 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-17 13:16:19,736 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-17 13:16:19,736 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：宿迁市
+2026-04-17 13:16:47,199 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 13:16:47,200 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：我这儿天气如何
+2026-04-17 13:16:52,786 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-17 13:16:52,787 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': '12345', 'detail_level': 'city'}
+2026-04-17 13:16:53,700 - agent - INFO -agent_tools.py:178 - 获取位置成功 (city): 宿迁市
+2026-04-17 13:16:53,700 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-17 13:16:53,746 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-17 13:16:53,748 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：宿迁市
+2026-04-17 13:16:57,939 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-17 13:16:57,940 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '宿迁市'}
+2026-04-17 13:16:58,130 - agent - INFO -agent_tools.py:68 - 成功获取宿迁市天气信息
+2026-04-17 13:16:58,131 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-17 13:17:07,411 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-17 13:17:07,413 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：【宿迁市天气】
+日期: 2026-04-17
+白天: 晴 23℃
+夜间: 晴 13℃
+风向: 西北 1-3级
+
+【明天预报】
+日期: 2026-04-18
+天气: 晴 12~26℃
+2026-04-17 13:17:45,801 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 1条消息。
+2026-04-17 13:17:45,802 - agent - DEBUG -middleware.py:36 - [log_before_model]HumanMessage消息列表：南京天气如何
+2026-04-17 13:17:49,373 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: get_city_name
+2026-04-17 13:17:49,373 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'user_id': '12345'}
+2026-04-17 13:17:50,123 - agent - INFO -agent_tools.py:178 - 获取位置成功 (city): 宿迁市
+2026-04-17 13:17:50,124 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： get_city_name调用成功
+2026-04-17 13:17:50,170 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 3条消息。
+2026-04-17 13:17:50,170 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：宿迁市
+2026-04-17 13:17:54,210 - agent - INFO -middleware.py:17 - [tool monitor]执行工具：: query_weather
+2026-04-17 13:17:54,211 - agent - INFO -middleware.py:18 - [tool monitor]传入参数：: {'city': '南京'}
+2026-04-17 13:17:54,393 - agent - INFO -agent_tools.py:68 - 成功获取南京市天气信息
+2026-04-17 13:17:54,393 - agent - INFO -middleware.py:21 - [tool monitor]工具执行结果： query_weather调用成功
+2026-04-17 13:17:56,081 - agent - INFO -middleware.py:35 - [log_before_model]即将调用模型，带有 5条消息。
+2026-04-17 13:17:56,082 - agent - DEBUG -middleware.py:36 - [log_before_model]ToolMessage消息列表：【南京市天气】
+日期: 2026-04-17
+白天: 阴 23℃
+夜间: 晴 15℃
+风向: 西北 1-3级
+
+【明天预报】
+日期: 2026-04-18
+天气: 晴 11~23℃

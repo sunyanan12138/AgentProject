@@ -1,0 +1,6 @@
+external_data_path: data/external/records.csv
+public_ip_sources:  https://ipv4.icanhazip.com
+public_ip_timeout : 3
+gaode_key : 1a89f236faf0975d0847e09d80bc78ad
+gaode_base_url: https://restapi.amap.com
+gaode_timeout: 5
